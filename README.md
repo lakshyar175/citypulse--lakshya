@@ -129,3 +129,28 @@ kill <PID>
 ```
 
 ![Task 5: List running processes](images/task5.png)
+
+## Q1: Create a JSON Object
+
+Answer:
+
+```json
+{
+  "name": "Lakshya",
+  "age": 20,
+  "course": "DT Engineering",
+  "college": "Atria University"
+}
+```
+
+## Q2: Create a JSON Object with an Array
+
+Answer:
+
+```json
+{
+  "name": "Lakshya",
+  "age": 20,
+  "skills": ["Python", "JavaScript", "SQL", "Prompt Engineering"]
+}
+```
